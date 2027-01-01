@@ -18,6 +18,9 @@ const entry =
   `${score}/100: ${sentence}`;
 
 const checks: Array<[string, boolean]> = [
+  ["score 0-100", score >= 0 && score <= 100],
+  ["receipt number positive", receiptNumber > 0],
+  ["receipt prefix", entry.startsWith("Red-pen receipt #")],
   ["length 1-400", entry.length >= 1 && entry.length <= 400],
   ["utf8 bytes within limit", new TextEncoder().encode(entry).length <= 400],
   ["single line", !entry.includes("\n")],
