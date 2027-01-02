@@ -4,13 +4,15 @@
 
 # One Sentence, One Person
 
-Red-pen receipt #0102, 100/100: he writes the way a lighthouse keeper
-logs weather — date first, wind second, feeling last and only if it
-changes the course, so one short line tells you where you stand and
-what to do before dark.
+Red-pen receipt #0102, 100/100: you write every hard message three
+times — first to win, then to be fair, then after midnight to be
+honest — so the red pen circles the third draft and writes the
+lesson only you needed: send that one first.
 
 `main.ts` (Node 22+, standard library only, no network) validates the
-receipt — number, score out of 100, one sentence, 1–400 characters —
-and writes it deterministically to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+receipt — number, score out of 100, one sentence carrying how this
+person writes, the red pen correction and the lesson, 1–400
+characters — and writes it deterministically to
+`$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
 Run: `node main.ts`
